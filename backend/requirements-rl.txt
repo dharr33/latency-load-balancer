@@ -1,0 +1,14 @@
+pip>=23.2
+setuptools>=68.0
+wheel>=0.41
+
+stable-baselines3==2.2.1
+gymnasium==0.29.1
+numpy==1.24.3
+pandas==2.0.3
+scikit-learn==1.3.0
+# Torch: choose prebuilt wheel matching your CUDA/CPU
+# CPU-only suggested default:
+torch==2.1.0+cpu
+# Use the following index URL for +cpu builds if needed:
+# --extra-index-url https://download.pytorch.org/whl/cpu

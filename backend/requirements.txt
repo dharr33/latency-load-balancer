@@ -1,0 +1,15 @@
+pip>=23.2
+setuptools>=68.0
+wheel>=0.41
+
+flask==3.1.0
+flask-socketio==5.3.7
+python-socketio==5.11.4
+simple-websocket==1.0.0
+flask-cors==5.0.0
+
+# If using eventlet/gevent for production-grade websockets, uncomment one:
+# eventlet==0.36.1
+# gevent==24.2.1
+
+numpy>=1.26.0
